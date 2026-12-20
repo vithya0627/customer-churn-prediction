@@ -1,0 +1,32 @@
+
+CUSTOMER HISTORY PREPARATION
+Project: Customer Churn Prediction
+
+1. DATASET DETAILS
+Total records: 160
+Total columns: 6
+
+2. DATA CLEANING
+- Removed unwanted spaces from contract values.
+- Converted contract values to lowercase.
+- Checked missing values.
+- Checked duplicate rows.
+
+3. VALIDATION
+- No missing values found.
+- No duplicate rows found.
+- Churn values are 0 and 1.
+- Contract categories are monthly,
+  annual and quarterly.
+
+4. ASSUMPTIONS
+- Churn 0 represents customers who stayed.
+- Churn 1 represents customers who left.
+- Original customer records were retained.
+
+5. LIMITATIONS
+- Dataset contains limited customer features.
+- Historical records alone cannot guarantee
+  future customer behaviour.
+
+END OF REPORT

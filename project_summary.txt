@@ -1,0 +1,51 @@
+
+CUSTOMER HISTORY PREPARATION
+Internship Project: Customer Churn Prediction
+
+1. DATASET OVERVIEW
+Total Records: 160
+Total Customers: 8
+Total Columns: 6
+
+2. DATA CLEANING
+- Checked missing values.
+- Checked duplicate records.
+- Standardized contract categories.
+- Encoded contract values:
+  Monthly = 0
+  Quarterly = 1
+  Annual = 2
+
+3. DATA SPLITTING
+- Used GroupShuffleSplit.
+- Training records: 120
+- Testing records: 40
+- Training customers: 6
+- Testing customers: 2
+- Customer leakage: None
+
+4. CHURN DISTRIBUTION
+Training:
+- Stayed (0): 97
+- Churned (1): 23
+
+Testing:
+- Stayed (0): 31
+- Churned (1): 9
+
+5. FINAL VALIDATION
+- Missing values: 0
+- Duplicate rows: 0
+- Both datasets contain churn classes 0 and 1.
+
+6. OUTPUT FILES
+- customer_history.csv
+- validation_report.csv
+- train_data.csv
+- test_data.csv
+- assumptions_and_decisions.txt
+
+CONCLUSION
+Customer history data was cleaned, standardized,
+encoded, validated and split into training and
+testing datasets using customer-wise grouping.
