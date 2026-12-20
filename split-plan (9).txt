@@ -1,0 +1,26 @@
+
+CUSTOMER HISTORY - TRAIN TEST SPLIT PLAN
+
+Total Records: 160
+
+Training Data:
+128 records (80%)
+
+Testing Data:
+32 records (20%)
+
+Method:
+Train Test Split
+
+Random State:
+42
+
+Stratification:
+Churn column
+
+Purpose:
+Training data is used to train
+the future machine learning model.
+
+Testing data is used to evaluate
+the model performance.
